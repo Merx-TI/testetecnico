@@ -1,12 +1,15 @@
- # Teste prático MERX Energia - TI 2024
+ # Teste prático MERX Energia - TI 2025
 
-## **Descrição | Proposta**
-- A proposta desse teste é consumir a [Marvel Comics API](https://developer.marvel.com/documentation/getting_started) e construir um website que permita a visualização dos personagens retornados por ela.
+## **Proposta**
+A proposta desse teste é consumir a [Marvel Comics API](https://developer.marvel.com/documentation/getting_started) e construir um website que permita a visualização dos personagens retornados por ela.
+
+## **Descrição**
 - No link acima você terá acesso a documentação e todos os passos necessários para ter acesso a API.
 - Através disso, será possível avaliar a sua capacidade em manipular o DOM e consumir dados de uma API externa, esse é um desafio exclusivamente de Frontend.
-- O foco da avaliação do teste será em construir uma interface simples e intuitiva para o usuário com as funcionalidades solicitadas bem implementadas.
-- Além disso, os itens que serão avaliados serão o consumo da API, tratamento de dados, UI/UX, implementação das funcionalidades, qualidade de código, segurança de dados e documentação.
-- Tenha atenção aos mínimos detalhes que possam ser implementados, mas o mais importante é garantir que o que foi feito, foi entregue com qualidade.
+- O foco da avaliação do teste será em **construir uma interface simples e intuitiva para o usuário** com as funcionalidades solicitadas bem implementadas.
+- Tenha atenção aos **mínimos detalhes** que possam ser implementados.
+- Garanta que as funcionalidades solicitadas foram entregues por completo.
+- Os itens que serão avaliados serão **UI/UX**, consumo da API, tratamento de dados, **implementação das funcionalidades**, qualidade de código, segurança de dados e **documentação**.
 
 ## **Funcionalidades**
 
@@ -21,13 +24,15 @@
 - Qualquer framework/biblioteca de estilização que você preferir.
 
 ## **Requisitos**
-- É fundamental que seja feito deploy do projeto final, **a não realização do deploy implicará na imediata desclassificação do candidato**. Existem diversos serviços gratuitos de hospedagem de aplicações. 
+- É fundamental que seja feito deploy do projeto final, **a não realização do deploy implicará na imediata desclassificação do candidato**. 
 - Também é obrigatório a entrega da documentação do projeto. Faça um README organizado com os principais pontos abaixo:
      1. Tecnologias utilizadas,
      2. Passo a passo para instalação e execução do projeto em uma máquina local,
-     3. Link do deploy do projeto.
+     3. Explicação/apresentação das funcionalidades implementadas,
+     4. Link do deploy do projeto.
+
 - **A entrega deverá ser apenas o link do repositório público no Github** (você pode manter ele privado durante a vigência do prazo e mudar a visibilidade para público próximo do final do prazo).
-- Iremos disponibilizar os meios de comunicação que o teste poderá ser enviado.
+- O teste deve ser entregue por email, respondendo o email de envio do teste.
 - Após enviar o link do repositório, é possível realizar commits até o final do prazo de entrega. Commits realizados após o prazo serão desconsiderados.
 
-## **Prazo limite para envio do repositório - 09/12/2024 ás 23:59h. Boa Sorte!**
+### **Prazo limite para envio do repositório - 20/07/2025 ás 23:59h. Boa Sorte!**
