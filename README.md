@@ -2,7 +2,7 @@
 
 ## **Proposta**
 
-A proposta desse teste é consumir a [PokéAPI](https://pokeapi.co/docs/v2) e construir um website que permita a visualização dos Pokémon retornados por ela.
+A proposta desse teste é consumir a [PokéAPI](https://pokeapi.co/) e construir um website que permita a visualização dos Pokémon retornados por ela.
 
 ## **Descrição**
 
