@@ -19,13 +19,13 @@ A proposta desse teste é consumir a [PokéAPI](https://pokeapi.co/) e construir
 - Criar uma página que liste os Pokémon com, no mínimo, imagem, nome, número e tipos, com paginação.
 - Criar uma página ou modal que mostre os detalhes de cada Pokémon selecionado, incluindo a descrição da espécie e a cadeia de evolução.
 - Implementar um search input que permita a busca por nome ou número.
-- Implementar um filtro por tipo, que funcione em conjunto com a busca e a paginação (ex.: buscar "pikachu" com o filtro "fire" ativo não deve retornar resultado).
+- Implementar um filtro por tipo, que funcione em conjunto com a busca e a paginação.
 - Tratar os estados de carregamento, nenhum resultado encontrado e erro.
 - A interface deve ser utilizável em celular e desktop.
 
 ## **Diferenciais (opcionais)**
 
-- Busca parcial por nome (ex.: "char" encontra Charmander, Charmeleon e Charizard).
+- Busca parcial por nome.
 - Debounce na busca.
 - Busca, filtro e página mantidos na URL.
 - Lista de favoritos persistida no navegador.
